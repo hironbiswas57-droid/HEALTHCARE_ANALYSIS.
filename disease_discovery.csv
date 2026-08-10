@@ -1,0 +1,16 @@
+"discovery_id","disorder_id","first_reported_date","discovering_institution","lead_researcher","journal_name","doi","medical_news_url"
+1,1,NULL,NULL,NULL,NULL,NULL,NULL
+2,2,NULL,NULL,NULL,NULL,NULL,NULL
+3,3,NULL,NULL,NULL,NULL,NULL,NULL
+4,4,NULL,NULL,NULL,NULL,NULL,NULL
+5,5,"2020-10-27","National Institutes of Health (NHGRI & NIAMS)","David B. Beck et al.","The New England Journal of Medicine","10.1056/NEJMoa2026834","https://www.nejm.org/doi/full/10.1056/NEJMoa2026834"
+6,6,"2017-02-08","University of Bonn","Olivera Kurolap et al.","The New England Journal of Medicine","10.1056/NEJMoa1610029","https://www.nejm.org/doi/full/10.1056/NEJMoa1610029"
+7,7,"2020-05-27","National Institutes of Health","Manju A. Kurian et al.","American Journal of Human Genetics",NULL,NULL
+8,8,"2021-03-18","Baylor College of Medicine","James R. Lupski et al.","American Journal of Human Genetics",NULL,NULL
+9,9,"2015-07-16","University of Adelaide","Jozef Gecz et al.","American Journal of Human Genetics",NULL,NULL
+10,10,"2015-02-12","University of Cambridge","Hal M. Hoffman et al.","Nature Genetics",NULL,NULL
+11,11,"2016-06-09","University of Cologne","Ingo Helbig et al.","American Journal of Human Genetics",NULL,NULL
+12,12,"2016-04-21","University of Michigan","Mohamed Mirzaa et al.","American Journal of Human Genetics",NULL,NULL
+13,13,"2016-08-11","National Institutes of Health","Neelam Giri et al.","Nature Genetics",NULL,NULL
+14,14,"2012-09-27","Baylor College of Medicine","Hudson H. Freeze et al.","American Journal of Human Genetics","10.1016/j.ajhg.2012.09.008","https://www.cell.com/ajhg/fulltext/S0002-9297(12)00415-0"
+15,15,"2011-05-18","National Institutes of Health","Mark J. St. Hilaire et al.","The New England Journal of Medicine","10.1056/NEJMoa1015996","https://www.nejm.org/doi/full/10.1056/NEJMoa1015996"
