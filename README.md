@@ -25,7 +25,7 @@ An end-to-end healthcare analytics project using PostgreSQL and Power BI to expl
 - MySQL query scripts for analysis
 - PPT summary of findings and insights
 # OUTCOMES
-The project showcases how healthcare organizations can leverage analytics to monitor operational performance, track newer genetic disorders or anomaly, and enhance patient care efficiency through data visualization and analysis and can integrate them in. 
+The project showcases how healthcare organizations can leverage analytics to monitor operational performance, track newer genetic disorders or anomaly, and enhance patient care efficiency through data visualization and analysis and can integrate them in, in order to record accounts of emerging genetic anomaly.  
 
 
  
